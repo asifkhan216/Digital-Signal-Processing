@@ -1,0 +1,39 @@
+comparison,diff,CI95,meaningful
+"YOLO - Classical (original, raw)",0.216,"[0.095, 0.351]",YES
+"YOLO - Classical (blur_L5, raw)",0.216,"[0.095, 0.338]",YES
+"YOLO - Classical (blur_L15, raw)",0.162,"[0.054, 0.284]",YES
+"YOLO - Classical (blur_L25, raw)",0.135,"[0.027, 0.257]",YES
+"YOLO - Classical (blur_L35, raw)",0.108,"[0.000, 0.216]",no
+"YOLO - Classical (low_g1.5_s5, raw)",0.176,"[0.054, 0.311]",YES
+"YOLO - Classical (low_g2.5_s15, raw)",0.108,"[-0.027, 0.243]",no
+"YOLO - Classical (combined, raw)",0.081,"[-0.041, 0.216]",no
+YOLO: clahe - raw (original),-0.027,"[-0.122, 0.068]",no
+YOLO: clahe - raw (blur_L5),-0.041,"[-0.108, 0.014]",no
+YOLO: restored - raw (blur_L5),0.027,"[-0.041, 0.108]",no
+YOLO: clahe - raw (blur_L15),0.0,"[-0.081, 0.081]",no
+YOLO: restored - raw (blur_L15),0.176,"[0.095, 0.257]",YES
+YOLO: clahe - raw (blur_L25),-0.027,"[-0.095, 0.041]",no
+YOLO: restored - raw (blur_L25),0.122,"[0.014, 0.216]",YES
+YOLO: clahe - raw (blur_L35),-0.027,"[-0.135, 0.068]",no
+YOLO: restored - raw (blur_L35),0.135,"[0.014, 0.244]",YES
+YOLO: clahe - raw (low_g1.5_s5),0.014,"[-0.081, 0.108]",no
+YOLO: restored - raw (low_g1.5_s5),-0.041,"[-0.162, 0.081]",no
+YOLO: clahe - raw (low_g2.5_s15),0.054,"[-0.014, 0.122]",no
+YOLO: restored - raw (low_g2.5_s15),-0.068,"[-0.203, 0.081]",no
+YOLO: clahe - raw (combined),-0.054,"[-0.135, 0.027]",no
+YOLO: restored - raw (combined),-0.095,"[-0.203, 0.014]",no
+Classical SVM: clahe - raw (original),0.014,"[-0.054, 0.081]",no
+Classical SVM: clahe - raw (blur_L5),-0.014,"[-0.068, 0.027]",no
+Classical SVM: restored - raw (blur_L5),0.0,"[-0.095, 0.095]",no
+Classical SVM: clahe - raw (blur_L15),0.041,"[0.000, 0.095]",no
+Classical SVM: restored - raw (blur_L15),0.108,"[0.000, 0.216]",no
+Classical SVM: clahe - raw (blur_L25),-0.014,"[-0.041, 0.000]",no
+Classical SVM: restored - raw (blur_L25),0.081,"[-0.027, 0.203]",no
+Classical SVM: clahe - raw (blur_L35),0.0,"[0.000, 0.000]",no
+Classical SVM: restored - raw (blur_L35),0.108,"[0.013, 0.216]",YES
+Classical SVM: clahe - raw (low_g1.5_s5),-0.041,"[-0.095, 0.000]",no
+Classical SVM: restored - raw (low_g1.5_s5),-0.027,"[-0.122, 0.054]",no
+Classical SVM: clahe - raw (low_g2.5_s15),-0.014,"[-0.081, 0.054]",no
+Classical SVM: restored - raw (low_g2.5_s15),0.0,"[-0.122, 0.122]",no
+Classical SVM: clahe - raw (combined),-0.027,"[-0.068, 0.000]",no
+Classical SVM: restored - raw (combined),-0.014,"[-0.095, 0.068]",no

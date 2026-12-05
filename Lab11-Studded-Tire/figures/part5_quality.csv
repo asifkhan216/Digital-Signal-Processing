@@ -1,0 +1,14 @@
+restoration,PSNR_before,PSNR_after,SSIM_before,SSIM_after
+wiener_L5,23.96,29.68,0.761,0.936
+wiener_L15,19.88,24.0,0.481,0.779
+wiener_L25,18.65,21.86,0.398,0.679
+wiener_L35,17.94,20.67,0.357,0.611
+wrongkernel_L9,19.88,18.5,0.481,0.333
+wrongkernel_L21,19.88,17.3,0.481,0.331
+low_g1.5_s5_gamma,18.73,33.96,0.835,0.942
+low_g1.5_s5_gamma_clahe,18.73,19.34,0.835,0.823
+low_g2.5_s15_gamma,12.31,22.63,0.421,0.727
+low_g2.5_s15_gamma_clahe,12.31,16.56,0.421,0.654
+combined_gamma,12.77,19.05,0.261,0.386
+combined_gamma_clahe,12.77,16.22,0.261,0.389
+combined_full,12.77,17.02,0.261,0.476
