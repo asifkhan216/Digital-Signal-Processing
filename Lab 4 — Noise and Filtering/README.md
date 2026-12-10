@@ -20,6 +20,8 @@ Salt \& Pepper noise
 
 The result can be seen in Figure 1.
 
+![image alt]()
+
 
 
 !images/Figure1\_Noise\_Comparison.png
