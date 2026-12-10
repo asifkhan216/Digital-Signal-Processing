@@ -64,7 +64,7 @@ The filtered images are shown in Figure 2.
 
 
 
-![image alt]()
+![image alt](https://github.com/asifkhan216/Digital-Signal-Processing/blob/50827dadaa41a99bcebaa8955a56c7b6769f7dcf/Lab%204%20%E2%80%94%20Noise%20and%20Filtering/images/Figure2_Filter_Comparison.png)
 
 
 
