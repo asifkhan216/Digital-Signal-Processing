@@ -42,7 +42,7 @@ The MATLAB output is shown below.
 
 
 
-!images/CommandWindow\_Output.png
+![image alt](https://github.com/asifkhan216/Digital-Signal-Processing/blob/1d4de31d80ab2eb5179058a1c0a8f7f1408ef06c/Lab%204%20%E2%80%94%20Noise%20and%20Filtering/images/CommandWindow_Output.png)
 
 
 
