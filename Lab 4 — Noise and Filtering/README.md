@@ -64,7 +64,7 @@ The filtered images are shown in Figure 2.
 
 
 
-!images/Figure2\_Filter\_Comparison.png
+![image alt]()
 
 
 
