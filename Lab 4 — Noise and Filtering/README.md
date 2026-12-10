@@ -20,7 +20,7 @@ Salt \& Pepper noise
 
 The result can be seen in Figure 1.
 
-![image alt]()
+![image alt](https://github.com/asifkhan216/Digital-Signal-Processing/blob/6cc49a16d2bbeb612486d112bec5c540df9b0270/Lab%204%20%E2%80%94%20Noise%20and%20Filtering/images/Figure1_Noise_Comparison.png)
 
 
 
